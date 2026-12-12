@@ -199,16 +199,14 @@ An interactive 3-page dashboard. 📄
 **Page 1: Customer Churn Analysis.** KPI cards (total customers, churned customers, churn rate 26.54%, retained customers, retention rate 73.46%), churn distribution, and churn by contract, dependents, tenure group, partner, senior citizen status, payment method and monthly-charge bins. Slicers: internet service, contract, gender.
 
 ![Customer Churn Analysis](powerbi/PBi1.jpg)
-![Dashboard 1](powerbi/PBi1.png)
 
 **Page 2: Service-Based Churn Analysis.** Churn by internet service, multiple lines, phone service, device protection, online backup and online security. Slicers: gender, churn.
 
-![Service-Based Churn Analysis](powerbi/PBi2.png)
+![Service-Based Churn Analysis](powerbi/PBi2.jpg)
 
 **Page 3: Charges and Financial Analysis.** Average tenure (32.37), average monthly charges (64.76), average total charges (2.28K) and total revenue at risk (139.13K, which matches the combined monthly charges of the 1,869 churned customers). Average monthly and total charges by churn, contract and tenure group.
 
-![Charges and Financial Analysis](powerbi/PBi3.png)
-
+![Charges and Financial Analysis](powerbi/PBi3.jpg)
 
 ---
 
