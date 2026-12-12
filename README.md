@@ -98,16 +98,7 @@ Customer churn is expensive: losing a customer means losing recurring revenue, a
 ### 4. Power BI dashboard
 
 A 3-page interactive dashboard with KPI cards and slicers (see [Power BI Dashboard](#power-bi-dashboard)).
-## Dashboard Preview
 
-### Dashboard 1
-![Dashboard 1](powerbi/PBi1.png)
-
-### Dashboard 2
-![Dashboard 2](powerbi/PBi2.png)
-
-### Dashboard 3
-![Dashboard 3](powerbi/PBi3.png)
 ---
 
 ## Key Findings
@@ -203,19 +194,20 @@ Lowering the threshold to 0.3 raises recall from 51% to 75% and gives the best F
 
 ## Power BI Dashboard
 
-An interactive 3-page dashboard. The PDF export is in [`powerbi/`](powerbi/).
+An interactive 3-page dashboard. 📄 **[Open the full dashboard (PDF)](powerbi/PowerBi_Dashboards.pdf)**
 
 **Page 1: Customer Churn Analysis.** KPI cards (total customers, churned customers, churn rate 26.54%, retained customers, retention rate 73.46%), churn distribution, and churn by contract, dependents, tenure group, partner, senior citizen status, payment method and monthly-charge bins. Slicers: internet service, contract, gender.
 
-![Customer Churn Analysis](images/dashboard_1_overview.png)
+![Customer Churn Analysis](powerbi/PBi1.png)
 
 **Page 2: Service-Based Churn Analysis.** Churn by internet service, multiple lines, phone service, device protection, online backup and online security. Slicers: gender, churn.
 
-![Service-Based Churn Analysis](images/dashboard_2_services.png)
+![Service-Based Churn Analysis](powerbi/PBi2.png)
 
 **Page 3: Charges and Financial Analysis.** Average tenure (32.37), average monthly charges (64.76), average total charges (2.28K) and total revenue at risk (139.13K, which matches the combined monthly charges of the 1,869 churned customers). Average monthly and total charges by churn, contract and tenure group.
 
-![Charges and Financial Analysis](images/dashboard_3_charges.png)
+![Charges and Financial Analysis](powerbi/PBi3.png)
+
 
 ---
 
