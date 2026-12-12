@@ -98,7 +98,16 @@ Customer churn is expensive: losing a customer means losing recurring revenue, a
 ### 4. Power BI dashboard
 
 A 3-page interactive dashboard with KPI cards and slicers (see [Power BI Dashboard](#power-bi-dashboard)).
+## Dashboard Preview
 
+### Dashboard 1
+![Dashboard 1](powerbi/PBi1.png)
+
+### Dashboard 2
+![Dashboard 2](powerbi/PBi2.png)
+
+### Dashboard 3
+![Dashboard 3](powerbi/PBi3.png)
 ---
 
 ## Key Findings
