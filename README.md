@@ -194,7 +194,7 @@ Lowering the threshold to 0.3 raises recall from 51% to 75% and gives the best F
 
 ## Power BI Dashboard
 
-An interactive 3-page dashboard. 📄 **[Open the full dashboard (PDF)](powerbi/PowerBi_Dashboards.pdf)**
+An interactive 3-page dashboard. 📄
 
 **Page 1: Customer Churn Analysis.** KPI cards (total customers, churned customers, churn rate 26.54%, retained customers, retention rate 73.46%), churn distribution, and churn by contract, dependents, tenure group, partner, senior citizen status, payment method and monthly-charge bins. Slicers: internet service, contract, gender.
 
